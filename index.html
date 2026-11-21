@@ -112,6 +112,51 @@
             width: 533px;
             box-sizing: border-box;
         }    
+              *{
+            box-sizing: border-box;
+        }
+        .body{
+            font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif
+
+        }
+        .container{
+            width: 900px;
+            border: 3px solid purple;
+            background-color: rgb(250, 226, 205);
+            margin: auto;    
+            /* for center */
+        }
+        .item{
+            border: 3px solid grey;
+            margin: 12px 3px;
+            padding: 12px 3px;
+            background: rgb(248, 238, 238);
+
+        }
+        #fruit{
+            float: right;
+            width: 48%;
+        }
+        #computer{
+            float: left;
+            width: 48%;
+        }
+        #stationary{
+            /* float: left; */
+            clear: both;
+            clear: left;
+            width: 100%;
+        }
+        p,h2{
+           /* text-align: right;
+           text-align: left;
+           text-align: center; */
+           text-align: justify;
+        }
+        h1{
+            margin: 23px auto;
+            width: 455px;
+        }
     </style>
 </head>
 <body>
@@ -355,6 +400,26 @@
     <div class="container">
         <h2>This is third heading</h2>
         <p id="third">Lorem ipsum dolor, sit amet consectetur adipisicing elit. Deserunt, quod veritatis magnam voluptates alias neque, ea, sint voluptatem quibusdam a aut illum facere eligendi atque. Sunt, tempora. Voluptatibus, omnis eaque.
+    </div>
+    <!-- Alignment -->
+     <div class="container">
+        <h1>Welcome to my store</h1>
+        <div id="fruits" class="item">
+            <h2>Fruits</h2>
+            <p id="fruitpara" class="para">Lorem ipsum dolor sit amet consectetur adipisicing elit. Sint mollitia incidunt est fugit tenetur? Ratione totam quos hic assumenda dolores voluptas tempora veritatis labore, veniam necessitatibus nihil nulla asperiores sunt similique! Deserunt, molestias magni! Lorem ipsum dolor sit amet consectetur adipisicing elit. Quam earum recusandae mollitia labore culpa similique quia excepturi, maxime suscipit nemo illum dignissimos, in deserunt doloremque blanditiis voluptates rerum numquam? Repellat at corrupti dolores recusandae.</p>
+        </div>
+        <div id="computer" class="item">
+            <h2>computer</h2>
+            <p id="computerpara" class="para">Lorem ipsum dolor sit amet consectetur adipisicing elit. Sint mollitia incidunt est fugit tenetur? Ratione totam quos hic assumenda dolores voluptas tempora veritatis labore, veniam necessitatibus nihil nulla asperiores sunt similique! Deserunt, molestias magni! Lorem ipsum dolor sit amet consectetur adipisicing elit. Aut inventore dolore consequuntur cumque nesciunt quibusdam deserunt necessitatibus voluptas repellendus iusto sunt, tempore impedit nostrum temporibus molestiae accusantium non laudantium mollitia culpa architecto eos vero!</p>
+        </div>
+        <div id="stationary" class="item">
+            <h2>stationary</h2>
+            <p id="stationarypara" class="para">Lorem ipsum dolor sit amet consectetur adipisicing elit. Sint mollitia incidunt est fugit tenetur? Ratione totam quos hic assumenda dolores voluptas tempora veritatis labore, veniam necessitatibus nihil nulla asperiores sunt similique! Deserunt, molestias magni! Lorem ipsum dolor sit amet consectetur adipisicing elit. Corporis minus ex eligendi, amet cum nulla deserunt ad magni necessitatibus aut impedit numquam? Ratione, provident architecto? Laboriosam ex sit veritatis at, ducimus vel sint veniam?</p>
+        </div>
+              <div id="glasses" class="item">
+            <h2>Glasses</h2>
+            <p id="glassespara" class="para">Lorem ipsum dolor sit amet consectetur adipisicing elit. Sint mollitia incidunt est fugit tenetur? Ratione totam quos hic assumenda dolores voluptas tempora veritatis labore, veniam necessitatibus nihil nulla asperiores sunt similique! Deserunt, molestias magni! Lorem ipsum dolor sit amet consectetur adipisicing elit. Corporis minus ex eligendi, amet cum nulla deserunt ad magni necessitatibus aut impedit numquam? Ratione, provident architecto? Laboriosam ex sit veritatis at, ducimus vel sint veniam?</p>
+        </div>
     </div>
 </body>
 </html>
