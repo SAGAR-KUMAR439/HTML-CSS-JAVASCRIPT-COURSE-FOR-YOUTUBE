@@ -157,6 +157,31 @@
             margin: 23px auto;
             width: 455px;
         }
+        .navbar{
+            background-color: #ffe1b9;
+            border-radius: 4px;
+        }
+        .navbar ul{
+            overflow: auto;
+        }
+        .navbar li{
+            float: left;
+            list-style: none;
+            margin: 12px 23px;
+        }
+        .navbar li a{
+            padding: 3px 3px;
+            text-decoration: none;
+            color: rgb(0, 0, 0);
+        }
+        .navbar li a:hover{
+            background-color: rgb(130, 0, 252);
+        }
+        .search{
+            float: right;
+            color: white;
+            padding: 9px 34px;
+        }
     </style>
 </head>
 <body>
@@ -421,5 +446,19 @@
             <p id="glassespara" class="para">Lorem ipsum dolor sit amet consectetur adipisicing elit. Sint mollitia incidunt est fugit tenetur? Ratione totam quos hic assumenda dolores voluptas tempora veritatis labore, veniam necessitatibus nihil nulla asperiores sunt similique! Deserunt, molestias magni! Lorem ipsum dolor sit amet consectetur adipisicing elit. Corporis minus ex eligendi, amet cum nulla deserunt ad magni necessitatibus aut impedit numquam? Ratione, provident architecto? Laboriosam ex sit veritatis at, ducimus vel sint veniam?</p>
         </div>
     </div>
+    <!-- Navigation Menu -->
+    <header>
+        <nav class="navbar">
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">About</a></li>
+                <li><a href="#">search</a></li>
+                <li><a href="#">Contact us</a></li>
+                <div class="search">
+                    <input type="text" name="search" id="search" placeholder="search on this website">
+                </div>
+            </ul>
+        </nav>
+    </header>
 </body>
 </html>
