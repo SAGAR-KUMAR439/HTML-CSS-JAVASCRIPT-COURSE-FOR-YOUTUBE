@@ -1,7 +1,7 @@
 /* p{
     color: red;
     background-color: yellow;
-} */
+}
 #mainspan{
     color: blue;
 }
@@ -12,4 +12,284 @@
 span , p{
     color:orange;
     background-color:lightblue;
+} */
+/* p {
+    color: purple;
+    background-color: seagreen !important;
+} */
+/* p{
+    font-family: 'Ubuntu', 'Franklin Gothic Medium' , 'Arial Narrow' , Arial, sans-serif;
+    font-size: 33px;  (1/96th of an inch)
+    line-height: 1.3em;
+} */
+/* span{
+    font-weight: bold;
+    font-style: italic;
+} */
+/* #FIRSTPARA{
+    color: red;  (COLOR BY NAME)
+    background-color: #0dfa19; 
+} */
+/* #SECONDPARA{
+    color: rgb(240, 11, 137); (COLOR BY RGB VALUE)
+    background-color: rgb(1, 255, 43)
+} */
+/* #THIRDPARA{
+    color: #fa0101; 
+    background-color: #0dfa19; (COLOR BY HEX VALUE)
+} */
+/* #firstpara {
+    background-color: yellow;
+    height:100px;
+    width: 455px;
+    border: 4px solid green;
+    border-width: 4px;
+    border-color: red;
+    border-style: solid; 
+    border-radius: 10px;
+}        
+#secondpara{
+    background-color: rgb(0, 255, 85);
+    height:100px;
+    width: 455px;
+    border-top: 2px solid violet;
+    border-right: 2px solid rgb(226, 18, 226);
+    border-bottom: 2px solid rgb(238, 134, 15);
+    border-left: 2px solid rgb(87, 62, 233);
+    border-top-left-radius: 4px;
+    border-top-right-radius: 14px;
+    border-bottom-left-radius: 8px;
+    border-bottom-right-radius: 24px;
 }
+#thirdpara{
+    height: 500px;
+    width: 455px;
+    background-image: url('https://www.libpng.org/pub/png/img_png/pengbrew_160x160.png');
+    border: 2px solid red;
+    background-repeat: no-repeat;  (repeat-x and repeat-y will make it repeat on x and y axix)
+    background-position: 192px 34px;
+    background-position: center center;
+    background-position: center top;
+    background-position: top top;
+    background-position: top center;
+    background-position: bottom right;
+} */
+    /* Universal selector */
+/* *{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    background-color: #e6cbf8;
+} */
+/* .container{
+    background-color: rgb(231,230,241);
+    border: 3px solid rgb(64,6,119);
+
+   (We can set margin/padding for top , bottom , left and right like this)
+    padding-top: 9px;
+    padding-bottom: 9px;
+    padding-left: 34px;
+    padding-right: 79px; 
+    margin-top: 3px;
+    margin-bottom: 5px;
+    margin-left: 34px;
+    margin-right: 5px;
+    margin : top right bottom left;
+    padding : top right bottom left;
+    padding: 23px 56px 6px 78px;
+    margin: 23px 56px 6px 78px;
+    padding: y(top/bottom) x(left/right);
+    margin: y(top/bottom) x(left/right);
+    padding: 34px 19px;
+    margin: 14px 19px;
+    border-radius: 23px;
+    width: 533px;
+    box-sizing: border-box;
+} */
+/* *{
+    box-sizing: border-box;
+}
+.body{
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif
+} */
+/* .container{
+    width: 900px;
+    border: 3px solid purple;
+    background-color: rgb(250, 226, 205);
+    margin: auto;    (for center)
+}
+.item{
+    border: 3px solid grey;
+    margin: 12px 3px;
+    padding: 12px 3px;
+    background: rgb(248, 238, 238);
+}
+#fruit{
+    float: right;
+    width: 48%;
+}
+#computer{
+    float: left;
+    width: 48%;
+}
+#stationary{
+    float: left;
+    clear: both;
+    clear: left;
+    width: 100%;
+}
+p,h2{
+    text-align: right;
+    text-align: left;
+    text-align: center;
+    text-align: justify;
+}
+h1{
+    margin: 23px auto;
+    width: 455px;
+}
+.navbar{
+    background-color: #ffe1b9;
+    border-radius: 4px;
+}
+.navbar ul{
+    overflow: auto;
+}
+.navbar li{
+    float: left;
+    list-style: none;
+    margin: 12px 23px;
+}
+.navbar li a{
+    padding: 3px 3px;
+    text-decoration: none;
+    color: rgb(0, 0, 0);
+}
+.navbar li a:hover{
+    background-color: rgb(130, 0, 252);
+}
+.search{
+    float: right;
+    color: white;
+    padding: 9px 34px;
+}
+.container{
+    border: 2px solid black;
+    height: 500px;
+    width: 900px;
+    display: flex;
+    align-items: center;
+    justify-content:center;
+    gap: 34px;
+    flex-direction: column;
+}
+.box{
+    border: 2px solid black;
+    height: 120px;
+    width: 120px;
+} */ 
+    /* css unit */
+/* html{
+    font-size: 20px;
+}
+.container{
+    border: 2px solid black;
+    margin: auto 23px;
+    padding: 23px 34px;
+    height: 50vh;
+    width: 50vw;
+}
+p{
+    font-size: 3em;
+    text-align: center;
+}
+.box{
+    background-color: rgb(229, 255, 0);
+    color: white;
+    text-align: center;
+    font-size: 72px;
+    display: none;
+}
+@media(max-width:1000px){
+    #box1{
+        display: block;
+        background-color: cyan;
+    }
+}
+@media(min-width:400px) and (max-width:500px){
+    #box2{
+        display: block;
+        background-color: rgb(250, 72, 1);
+    }
+}
+@media(min-width:600px) and (max-width:700px){
+    #box3{
+        display: block;
+        background-color: rgb(0, 250, 42);
+    }
+}
+@media(min-width:800px) and (max-width:900px){
+    #box4{
+        display: block;
+        background-color: rgb(255, 4, 222);
+        }
+} */
+
+
+    /* much more psuedo selectors */
+
+/* input{
+    background-color: rgb(255, 255, 255);
+    color: black;
+    font-weight: bold;
+}
+input[type='text']{
+    background-color: lime;
+}
+input[type='email']{
+    background-color: rgb(132, 0, 255);
+} */
+/* a:nth-child(3){
+    background-color: red;
+}
+a:nth-child(2n+0){
+    background-color: darkorange;
+} */
+/* a:nth-child(3n+3){
+    background-color: yellow;
+} */
+/* a:nth-child(odd){
+    background-color: yellow;
+} */
+/* a:nth-child(even){
+    background-color: yellow;
+} */
+/* a[target]{
+    background-color: cyan;
+}
+a[target=_self]{
+    background-color: rgb(230, 11, 200);
+}   */
+    /* before & after Puedo Selectors */
+/* .item{
+    border: 2px solid red;
+    margin: auto 23px;
+    padding: 23px 23px;
+    text-align: center;
+}
+h1{
+    text-align: center;
+    font-size: 2rem;
+}
+.container::before{
+    content: "CSS Tutorial for beginers";
+    cursor: pointer;
+}
+.container::after{
+    content: "CSS Tutorial for beginers";
+    cursor: pointer;
+    background-color: rgb(58, 127, 187);
+} */
